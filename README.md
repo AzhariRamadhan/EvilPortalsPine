@@ -33,11 +33,16 @@ captive portal).
 | 14 | `link11-login`          | Link11 (Lintasarta)               | Email + ID pelanggan    |
 | 15 | `starlink-login`        | Starlink                          | Email                   |
 
+Setiap portal memakai **icon/logo brand provider** (inline SVG, offline-safe),
+tanpa banner warning — halaman terlihat seperti portal login asli: satu field
+identitas ter-isi otomatis (`autofocus`), field **kata sandi `required`** sebagai
+fokus utama target, dan tombol submit langsung menangkap kredensial.
+
 Detail teknis dan cara deploy: [INDONESIA.md](INDONESIA.md)
 
 ### Screenshot Portal Indonesia
 
-Seluruh 15 portal (tampilan viewport mobile 390x844):
+Seluruh 15 portal (tampilan viewport mobile 390x844, tanpa warning banner):
 
 ![Gallery 15 portal Indonesia](docs/screenshots/indonesia-portals-gallery.png)
 

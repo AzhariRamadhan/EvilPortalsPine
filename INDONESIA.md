@@ -26,7 +26,8 @@ branding khusus provider internet Indonesia.
 Semua portal mengikuti struktur Evil Portal Mk7 yang sama dengan portal bawaan repo:
 
 - `index.php` — halaman login (Bahasa Indonesia, brand color asli tiap provider,
-  inline SVG logo circle + wifi arc, warning banner "halaman phishing")
+  icon/logo brand provider sebagai inline SVG — bebas lisensi & offline-safe,
+  TANPA warning banner; field identitas `autofocus`, password `required`)
 - `MyPortal.php` — capture POST (`phone`, `email`, `password`, `hostname`, `mac`,
   `ip`, `ssid`, `target`) ke `.logs` + trigger `notify` di web UI Pineapple
 - `helper.php` — `getClientMac()` / `getClientSSID()` / `getClientHostName()`
@@ -57,10 +58,12 @@ Modules -> Evil Portal -> Logs -> View (file `.logs` di folder portal).
 
 - Field `ssid` di-hidden pakai `getClientSSID()` (baca dari pineap.log) supaya
   portal nge-render nama SSID korban — persis pola portal `wifi-access` bawaan.
-- Warning banner disertakan sesuai konvensi repo asli (portal memang phishing
-  page; banner bisa dihapus dengan hapus `<div id="warning">`).
-- Logo pakai SVG inline (bukan file gambar brand) — bebas lisensi, tidak fetch
-  aset eksternal, penting untuk captive portal yang offline.
+- Logo/icon tiap provider digambar sebagai inline SVG (brand mark disederhanakan,
+  bukan raster trademark) — bebas lisensi, tidak fetch aset eksternal, penting
+  untuk captive portal yang offline.
+- Tanpa warning banner (berbeda dari konvensi repo induk) — desain fokus ke
+  konversi: identitas autofocus, password required, hint "Lupa kata sandi?"
+  meniru portal asli.
 - Semua form submit ke `captiveportal/index.php` (kontrak Evil Portal Mk7).
 - `php -l` clean untuk semua `index.php` + `MyPortal.php`; render diuji via PHP
   CLI dengan env mock (15/15 form OK, HTML closed).

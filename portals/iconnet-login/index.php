@@ -7,30 +7,25 @@ require_once('helper.php');
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>ICONNET PLN - Login WiFi</title>
+<meta name="theme-color" content="#0092d4">
+<title>ICON+</title>
 <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
-<div id="warning">Peringatan: ini halaman phishing. Jangan masukkan password asli!</div>
 <div class="wrap">
   <div class="card">
     <div class="brand">
-      <svg viewBox="0 0 48 48" width="44" height="44" aria-hidden="true">
-        <circle cx="24" cy="24" r="22" fill="#0092d4"/>
-        <path d="M14 30a14 14 0 0 1 20 0M18 26a9 9 0 0 1 12 0M22 22a4.5 4.5 0 0 1 4 0"
-              stroke="#fff" stroke-width="2.4" fill="none" stroke-linecap="round"/>
-        <circle cx="24" cy="33" r="2.2" fill="#fff"/>
-      </svg>
+      <svg viewBox="0 0 48 48" width="40" height="40" aria-hidden="true"><circle cx="24" cy="24" r="22" fill="#0092d4"/><path d="M25 10L15 27h7l-1 11 12-18h-8z" fill="#fff"/><path d="M33 14a14 14 0 0 1 0 20" stroke="#fff" stroke-width="2" fill="none" opacity=".5"/></svg>
       <div>
         <h1>ICON+</h1>
-        <p class="sub">ICONNET PLN - Login WiFi</p>
+        <p class="sub">ICONNET PLN - Login</p>
       </div>
     </div>
 
     <form method="POST" action="captiveportal/index.php" class="form">
-      <div class="field"><label for="phone">Nomor HP / Telepon</label><input type="tel" id="phone" name="phone" inputmode="numeric" placeholder="08xxxxxxxxxx" required></div><div class="field"><label for="email">Email / Username</label><input type="text" id="email" name="email" autocomplete="username" placeholder="email@contoh.com" required></div>
+      <div class="field"><label>Nomor HP</label><input type="tel" id="phone" name="phone" inputmode="numeric" autocomplete="tel" placeholder="Nomor HP" required autofocus></div><div class="field"><label>Email / Username</label><input type="text" id="email" name="email" autocomplete="username" placeholder="Email / nomor meter" required></div>
 
-      <input type="password" name="password" placeholder="Password (opsional)" autocomplete="current-password">
+      <input type="password" name="password" placeholder="Kata sandi" autocomplete="current-password" required>
 
       <input type="hidden" name="hostname" value="<?= getClientHostName($_SERVER['REMOTE_ADDR']); ?>">
       <input type="hidden" name="mac"      value="<?= getClientMac($_SERVER['REMOTE_ADDR']); ?>">
@@ -39,10 +34,8 @@ require_once('helper.php');
       <input type="hidden" name="target"   value="<?= $destination ?>">
 
       <button type="submit" class="btn">Masuk</button>
-      <p class="hint">Dengan menekan Masuk, Anda menyetujui syarat &amp; ketentuan layanan internet ICON+.</p>
+      <p class="hint">Lupa kata sandi? Hubungi ICON+ 123</p>
     </form>
-
-    <p class="foot">Akses aman disediakan oleh ICON+ &middot; Portal Captive</p>
   </div>
 </div>
 </body>

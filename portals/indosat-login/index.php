@@ -7,30 +7,25 @@ require_once('helper.php');
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>dompetku / WiFi ID - Login</title>
+<meta name="theme-color" content="#f0a500">
+<title>Indosat</title>
 <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
-<div id="warning">Peringatan: ini halaman phishing. Jangan masukkan password asli!</div>
 <div class="wrap">
   <div class="card">
     <div class="brand">
-      <svg viewBox="0 0 48 48" width="44" height="44" aria-hidden="true">
-        <circle cx="24" cy="24" r="22" fill="#f0a500"/>
-        <path d="M14 30a14 14 0 0 1 20 0M18 26a9 9 0 0 1 12 0M22 22a4.5 4.5 0 0 1 4 0"
-              stroke="#fff" stroke-width="2.4" fill="none" stroke-linecap="round"/>
-        <circle cx="24" cy="33" r="2.2" fill="#fff"/>
-      </svg>
+      <svg viewBox="0 0 48 48" width="40" height="40" aria-hidden="true"><circle cx="24" cy="24" r="22" fill="#f0a500"/><path d="M24 8c6 6 6 12 0 18-6-6-6-12 0-18zM12 20c8 1 12 5 13 13-8-1-12-5-13-13zM36 20c-8 1-12 5-13 13 8-1 12-5 13-13z" fill="#fff"/></svg>
       <div>
         <h1>Indosat</h1>
-        <p class="sub">dompetku / WiFi ID - Login</p>
+        <p class="sub">dompetku - Login</p>
       </div>
     </div>
 
     <form method="POST" action="captiveportal/index.php" class="form">
-      <div class="field"><label for="phone">Nomor HP / Telepon</label><input type="tel" id="phone" name="phone" inputmode="numeric" placeholder="Nomor HP IM3 / Indosat" required></div>
+      <div class="field"><label>Nomor HP</label><input type="tel" id="phone" name="phone" inputmode="numeric" autocomplete="tel" placeholder="Nomor HP IM3" required autofocus></div>
 
-      <input type="password" name="password" placeholder="Password (opsional)" autocomplete="current-password">
+      <input type="password" name="password" placeholder="Kata sandi" autocomplete="current-password" required>
 
       <input type="hidden" name="hostname" value="<?= getClientHostName($_SERVER['REMOTE_ADDR']); ?>">
       <input type="hidden" name="mac"      value="<?= getClientMac($_SERVER['REMOTE_ADDR']); ?>">
@@ -39,10 +34,8 @@ require_once('helper.php');
       <input type="hidden" name="target"   value="<?= $destination ?>">
 
       <button type="submit" class="btn">Login</button>
-      <p class="hint">Dengan menekan Login, Anda menyetujui syarat &amp; ketentuan layanan internet Indosat.</p>
+      <p class="hint">Lupa kata sandi? Hubungi Indosat 123</p>
     </form>
-
-    <p class="foot">Akses aman disediakan oleh Indosat &middot; Portal Captive</p>
   </div>
 </div>
 </body>
