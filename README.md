@@ -10,43 +10,48 @@ This project requires you to install the Evil Portal captive portal module. To i
 
 ## 🇮🇩 Evil Portals Indonesia (provider lokal)
 
-Fork ini dilengkapi **15 evil portal captive khusus provider internet Indonesia**,
-branding, warna, dan gaya login mengikuti portal asli masing-masing provider,
-UI Bahasa Indonesia, mobile-first, dan tanpa aset eksternal (offline-safe untuk
-captive portal).
+Fork ini dilengkapi **15 evil portal captive khusus provider internet Indonesia**
+— IndiHome, Telkomsel, XL, Indosat, Tri, Smartfren, Biznet, MyRepublic,
+First Media, ICONNET, CBN, MNC Play, NPNNeta, Link11, dan Starlink.
 
-| #  | Portal                  | Provider                          | Form input              |
-|----|-------------------------|-----------------------------------|-------------------------|
-| 1  | `indihome-login`        | IndiHome (Telkom)                 | Nomor HP                |
-| 2  | `telkomsel-login`       | Telkomsel / byu                   | Nomor HP                |
-| 3  | `xl-axiata-login`       | XL Axiata / XL Home               | Nomor HP                |
-| 4  | `indosat-login`         | Indosat Ooredoo / dompetku        | Nomor HP                |
-| 5  | `tri-login`             | Tri (3) / Always ON               | Nomor HP                |
-| 6  | `smartfren-login`       | Smartfren / OTSA                  | Nomor HP                |
-| 7  | `biznet-login`          | Biznet Homes                      | Email                   |
-| 8  | `myrepublic-login`      | MyRepublic                        | Email + HP              |
-| 9  | `firstmedia-login`      | First Media                       | Email + HP              |
-| 10 | `iconnet-login`         | ICONNET (PLN)                     | Email / nomor meter     |
-| 11 | `cbn-login`             | CBN Fiber                         | Nomor HP / ID pelanggan |
-| 12 | `mncplay-login`         | MNC Play                          | Email + HP              |
-| 13 | `neta-login`            | NPNNeta / Medium                  | Nomor HP                |
-| 14 | `link11-login`          | Link11 (Lintasarta)               | Email + ID pelanggan    |
-| 15 | `starlink-login`        | Starlink                          | Email                   |
+Desain tiap portal meniru portal login asli provider-nya:
 
-Setiap portal memakai **icon/logo brand provider** (inline SVG, offline-safe),
-tanpa banner warning — halaman terlihat seperti portal login asli: satu field
-identitas ter-isi otomatis (`autofocus`), field **kata sandi `required`** sebagai
-fokus utama target, dan tombol submit langsung menangkap kredensial.
+- **Icon/logo brand provider** sebagai inline SVG (offline-safe, bebas lisensi)
+- **Tanpa banner warning** — halaman terlihat seperti portal captive asli
+- **Password-first**: field identitas ter-fokus otomatis (`autofocus`), field
+  **kata sandi `required`**, hint "Lupa kata sandi?" — target langsung diajak
+  input password, kredensial langsung tertangkap saat submit
+- **UI Bahasa Indonesia**, mobile-first, tanpa aset eksternal
+
+### Daftar Portal
+
+| #  | Portal                  | Provider                          | Icon   | Form input              |
+|----|-------------------------|-----------------------------------|--------|-------------------------|
+| 1  | `indihome-login`        | IndiHome (Telkom)                 | 🔴 wifi-arc | Nomor HP          |
+| 2  | `telkomsel-login`       | Telkomsel / byu                   | 🔴 circle   | Nomor HP          |
+| 3  | `xl-axiata-login`       | XL Axiata / XL Home               | 🔵 X-cross   | Nomor HP          |
+| 4  | `indosat-login`         | Indosat Ooredoo / dompetku        | 🟡 flower   | Nomor HP          |
+| 5  | `tri-login`             | Tri (3) / Always ON               | 🟢 angka 3  | Nomor HP          |
+| 6  | `smartfren-login`       | Smartfren / OTSA                  | 🔴 petir    | Nomor HP          |
+| 7  | `biznet-login`          | Biznet Homes                      | 🟠 parabola | Email             |
+| 8  | `myrepublic-login`      | MyRepublic                        | 🔴 huruf M  | Email + HP        |
+| 9  | `firstmedia-login`      | First Media                       | 🔵 bar FM   | Email + HP        |
+| 10 | `iconnet-login`         | ICONNET (PLN)                     | 🔵 petir    | Email / nomor meter|
+| 11 | `cbn-login`             | CBN Fiber                         | 🔵 pulse    | Nomor HP / ID    |
+| 12 | `mncplay-login`         | MNC Play                          | 🔵 huruf W  | Email + HP        |
+| 13 | `neta-login`            | NPNNeta / Medium                  | 🟣 huruf N  | Nomor HP          |
+| 14 | `link11-login`          | Link11 (Lintasarta)               | 🔴 double-bar| Email + ID       |
+| 15 | `starlink-login`        | Starlink                          | ⚫ bintang+orbit | Email       |
 
 Detail teknis dan cara deploy: [INDONESIA.md](INDONESIA.md)
 
 ### Screenshot Portal Indonesia
 
-Seluruh 15 portal (tampilan viewport mobile 390x844, tanpa warning banner):
+Seluruh 15 portal (viewport mobile 390x844, tanpa warning banner):
 
 ![Gallery 15 portal Indonesia](docs/screenshots/indonesia-portals-gallery.png)
 
-Per portal:
+Per portal (klik untuk ukuran penuh):
 
 <table>
   <tr>
@@ -72,9 +77,20 @@ Per portal:
   </tr>
 </table>
 
-Deploy semua portal Indonesia sekaligus:
+### Deploy
+
+Copy portal yang diinginkan ke Pineapple (Tetra: `/root/portals/`, Nano: `/sd/portals/`):
+
+    scp -r portals/indihome-login root@172.16.42.1:/root/portals/
+
+Atau semua portal Indonesia sekaligus:
 
     scp -r portals/*-login root@172.16.42.1:/root/portals/
+
+Lalu di web UI Pineapple: Modules -> Evil Portal -> start -> pilih portal.
+Kredensial yang tertangkap (`phone`/`email` + `password` + MAC/IP/SSID/hostname
+korban) muncul sebagai notifikasi, dan log lengkap ada di
+Modules -> Evil Portal -> Logs -> View.
 
 ---
 
