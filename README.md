@@ -8,6 +8,71 @@ This project requires you to install the Evil Portal captive portal module. To i
 
 ---
 
+## 🇮🇩 Evil Portals Indonesia (provider lokal)
+
+Fork ini dilengkapi **15 evil portal captive khusus provider internet Indonesia**,
+branding, warna, dan gaya login mengikuti portal asli masing-masing provider,
+UI Bahasa Indonesia, mobile-first, dan tanpa aset eksternal (offline-safe untuk
+captive portal).
+
+| #  | Portal                  | Provider                          | Form input              |
+|----|-------------------------|-----------------------------------|-------------------------|
+| 1  | `indihome-login`        | IndiHome (Telkom)                 | Nomor HP                |
+| 2  | `telkomsel-login`       | Telkomsel / byu                   | Nomor HP                |
+| 3  | `xl-axiata-login`       | XL Axiata / XL Home               | Nomor HP                |
+| 4  | `indosat-login`         | Indosat Ooredoo / dompetku        | Nomor HP                |
+| 5  | `tri-login`             | Tri (3) / Always ON               | Nomor HP                |
+| 6  | `smartfren-login`       | Smartfren / OTSA                  | Nomor HP                |
+| 7  | `biznet-login`          | Biznet Homes                      | Email                   |
+| 8  | `myrepublic-login`      | MyRepublic                        | Email + HP              |
+| 9  | `firstmedia-login`      | First Media                       | Email + HP              |
+| 10 | `iconnet-login`         | ICONNET (PLN)                     | Email / nomor meter     |
+| 11 | `cbn-login`             | CBN Fiber                         | Nomor HP / ID pelanggan |
+| 12 | `mncplay-login`         | MNC Play                          | Email + HP              |
+| 13 | `neta-login`            | NPNNeta / Medium                  | Nomor HP                |
+| 14 | `link11-login`          | Link11 (Lintasarta)               | Email + ID pelanggan    |
+| 15 | `starlink-login`        | Starlink                          | Email                   |
+
+Detail teknis dan cara deploy: [INDONESIA.md](INDONESIA.md)
+
+### Screenshot Portal Indonesia
+
+Seluruh 15 portal (tampilan viewport mobile 390x844):
+
+![Gallery 15 portal Indonesia](docs/screenshots/indonesia-portals-gallery.png)
+
+Per portal:
+
+<table>
+  <tr>
+    <td align="center"><a href="docs/screenshots/indihome.png"><img src="docs/screenshots/indihome.png" width="180"/></a><br/><b>IndiHome</b></td>
+    <td align="center"><a href="docs/screenshots/telkomsel.png"><img src="docs/screenshots/telkomsel.png" width="180"/></a><br/><b>Telkomsel</b></td>
+    <td align="center"><a href="docs/screenshots/xl-axiata.png"><img src="docs/screenshots/xl-axiata.png" width="180"/></a><br/><b>XL Axiata</b></td>
+    <td align="center"><a href="docs/screenshots/indosat.png"><img src="docs/screenshots/indosat.png" width="180"/></a><br/><b>Indosat</b></td>
+    <td align="center"><a href="docs/screenshots/tri.png"><img src="docs/screenshots/tri.png" width="180"/></a><br/><b>Tri</b></td>
+  </tr>
+  <tr>
+    <td align="center"><a href="docs/screenshots/smartfren.png"><img src="docs/screenshots/smartfren.png" width="180"/></a><br/><b>Smartfren</b></td>
+    <td align="center"><a href="docs/screenshots/biznet.png"><img src="docs/screenshots/biznet.png" width="180"/></a><br/><b>Biznet</b></td>
+    <td align="center"><a href="docs/screenshots/myrepublic.png"><img src="docs/screenshots/myrepublic.png" width="180"/></a><br/><b>MyRepublic</b></td>
+    <td align="center"><a href="docs/screenshots/firstmedia.png"><img src="docs/screenshots/firstmedia.png" width="180"/></a><br/><b>First Media</b></td>
+    <td align="center"><a href="docs/screenshots/iconnet.png"><img src="docs/screenshots/iconnet.png" width="180"/></a><br/><b>ICONNET</b></td>
+  </tr>
+  <tr>
+    <td align="center"><a href="docs/screenshots/cbn.png"><img src="docs/screenshots/cbn.png" width="180"/></a><br/><b>CBN Fiber</b></td>
+    <td align="center"><a href="docs/screenshots/mncplay.png"><img src="docs/screenshots/mncplay.png" width="180"/></a><br/><b>MNC Play</b></td>
+    <td align="center"><a href="docs/screenshots/neta.png"><img src="docs/screenshots/neta.png" width="180"/></a><br/><b>NPNNeta</b></td>
+    <td align="center"><a href="docs/screenshots/link11.png"><img src="docs/screenshots/link11.png" width="180"/></a><br/><b>Link11</b></td>
+    <td align="center"><a href="docs/screenshots/starlink.png"><img src="docs/screenshots/starlink.png" width="180"/></a><br/><b>Starlink</b></td>
+  </tr>
+</table>
+
+Deploy semua portal Indonesia sekaligus:
+
+    scp -r portals/*-login root@172.16.42.1:/root/portals/
+
+---
+
 #### Usage
 
 Clone the repository
@@ -59,3 +124,5 @@ Evil Portals is distributed under the GNU GENERAL PUBLIC LICENSE v3. See [LICENS
 Some of the portals here are also available for [Wifiphisher](https://github.com/wifiphisher/wifiphisher), available here [wifiphisher/extra-phishing-pages](https://github.com/wifiphisher/extra-phishing-pages)
 
 Credit for the orignial project goes to [Kleo Bercero](https://kbeflo.github.io/)
+
+Evil Portals Indonesia additions: [AzhariRamadhan](https://github.com/AzhariRamadhan)
