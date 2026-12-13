@@ -1,0 +1,77 @@
+[
+  {
+    "dir": "indihome-login",
+    "name": "IndiHome",
+    "form": "phone"
+  },
+  {
+    "dir": "telkomsel-login",
+    "name": "Telkomsel",
+    "form": "phone"
+  },
+  {
+    "dir": "xl-axiata-login",
+    "name": "XL Axiata",
+    "form": "phone"
+  },
+  {
+    "dir": "indosat-login",
+    "name": "Indosat",
+    "form": "phone"
+  },
+  {
+    "dir": "tri-login",
+    "name": "Tri",
+    "form": "phone"
+  },
+  {
+    "dir": "smartfren-login",
+    "name": "Smartfren",
+    "form": "phone"
+  },
+  {
+    "dir": "biznet-login",
+    "name": "Biznet",
+    "form": "email"
+  },
+  {
+    "dir": "myrepublic-login",
+    "name": "MyRepublic",
+    "form": "both"
+  },
+  {
+    "dir": "firstmedia-login",
+    "name": "First Media",
+    "form": "both"
+  },
+  {
+    "dir": "iconnet-login",
+    "name": "ICON+",
+    "form": "both"
+  },
+  {
+    "dir": "cbn-login",
+    "name": "CBN Fiber",
+    "form": "phone"
+  },
+  {
+    "dir": "mncplay-login",
+    "name": "MNC Play",
+    "form": "both"
+  },
+  {
+    "dir": "neta-login",
+    "name": "NPNNeta",
+    "form": "phone"
+  },
+  {
+    "dir": "link11-login",
+    "name": "Link11",
+    "form": "both"
+  },
+  {
+    "dir": "starlink-login",
+    "name": "Starlink",
+    "form": "email"
+  }
+]
