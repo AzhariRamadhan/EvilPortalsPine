@@ -15,7 +15,7 @@ require_once('helper.php');
 <div class="wrap">
   <div class="card">
     <div class="brand">
-      <svg viewBox="0 0 48 48" width="40" height="40" aria-hidden="true"><circle cx="24" cy="24" r="22" fill="#0092d4"/><path d="M25 10L15 27h7l-1 11 12-18h-8z" fill="#fff"/><path d="M33 14a14 14 0 0 1 0 20" stroke="#fff" stroke-width="2" fill="none" opacity=".5"/></svg>
+      <img src="assets/img/logo.png" alt="logo" class="brand-logo" width="40" height="40">
       <div>
         <h1>ICON+</h1>
         <p class="sub">ICONNET PLN - Login</p>

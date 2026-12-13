@@ -15,7 +15,7 @@ require_once('helper.php');
 <div class="wrap">
   <div class="card">
     <div class="brand">
-      <svg viewBox="0 0 48 48" width="40" height="40" aria-hidden="true"><circle cx="24" cy="24" r="22" fill="#0b6cb5"/><path d="M14 14l20 20M34 14L14 34" stroke="#fff" stroke-width="5" stroke-linecap="round"/><path d="M10 24h28" stroke="#fff" stroke-width="3" opacity=".35"/></svg>
+      <img src="assets/img/logo.png" alt="logo" class="brand-logo" width="40" height="40">
       <div>
         <h1>XL Axiata</h1>
         <p class="sub">XL Home - Login</p>

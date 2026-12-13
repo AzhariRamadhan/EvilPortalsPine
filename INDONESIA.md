@@ -26,8 +26,10 @@ branding khusus provider internet Indonesia.
 Semua portal mengikuti struktur Evil Portal Mk7 yang sama dengan portal bawaan repo:
 
 - `index.php` — halaman login (Bahasa Indonesia, brand color asli tiap provider,
-  icon/logo brand provider sebagai inline SVG — bebas lisensi & offline-safe,
   TANPA warning banner; field identitas `autofocus`, password `required`)
+- `assets/img/logo.png` — logo asli provider (konversi 96px dari aset logo publik
+  zonalogo.com, ~12 KB) untuk 11 portal; portal tanpa aset publik
+  (Tri, MNC Play, NPNNeta, Link11) memakai brand mark SVG inline
 - `MyPortal.php` — capture POST (`phone`, `email`, `password`, `hostname`, `mac`,
   `ip`, `ssid`, `target`) ke `.logs` + trigger `notify` di web UI Pineapple
 - `helper.php` — `getClientMac()` / `getClientSSID()` / `getClientHostName()`
@@ -58,9 +60,9 @@ Modules -> Evil Portal -> Logs -> View (file `.logs` di folder portal).
 
 - Field `ssid` di-hidden pakai `getClientSSID()` (baca dari pineap.log) supaya
   portal nge-render nama SSID korban — persis pola portal `wifi-access` bawaan.
-- Logo/icon tiap provider digambar sebagai inline SVG (brand mark disederhanakan,
-  bukan raster trademark) — bebas lisensi, tidak fetch aset eksternal, penting
-  untuk captive portal yang offline.
+- Logo provider: raster asli (webp→png 96px, file lokal — tetap offline-safe,
+  tidak fetch eksternal). Aset dari zonalogo.com (kategori Internet Service
+  Provider); 4 portal yang tidak tersedia di sana memakai SVG brand mark.
 - Tanpa warning banner (berbeda dari konvensi repo induk) — desain fokus ke
   konversi: identitas autofocus, password required, hint "Lupa kata sandi?"
   meniru portal asli.

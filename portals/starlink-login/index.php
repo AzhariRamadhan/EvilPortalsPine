@@ -15,7 +15,7 @@ require_once('helper.php');
 <div class="wrap">
   <div class="card">
     <div class="brand">
-      <svg viewBox="0 0 48 48" width="40" height="40" aria-hidden="true"><circle cx="24" cy="24" r="22" fill="#0f1b3d"/><path d="M24 8l3 9h9l-7 6 3 9-8-6-8 6 3-9-7-6h9z" fill="#fff"/><path d="M8 34h32" stroke="#fff" stroke-width="2.4" stroke-linecap="round" opacity=".7"/></svg>
+      <img src="assets/img/logo.png" alt="logo" class="brand-logo" width="40" height="40">
       <div>
         <h1>Starlink</h1>
         <p class="sub">WiFi - Login</p>

@@ -15,7 +15,7 @@ require_once('helper.php');
 <div class="wrap">
   <div class="card">
     <div class="brand">
-      <svg viewBox="0 0 48 48" width="40" height="40" aria-hidden="true"><circle cx="24" cy="24" r="22" fill="#f0a500"/><path d="M24 8c6 6 6 12 0 18-6-6-6-12 0-18zM12 20c8 1 12 5 13 13-8-1-12-5-13-13zM36 20c-8 1-12 5-13 13 8-1 12-5 13-13z" fill="#fff"/></svg>
+      <img src="assets/img/logo.png" alt="logo" class="brand-logo" width="40" height="40">
       <div>
         <h1>Indosat</h1>
         <p class="sub">dompetku - Login</p>

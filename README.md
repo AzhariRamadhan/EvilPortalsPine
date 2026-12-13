@@ -10,13 +10,16 @@ This project requires you to install the Evil Portal captive portal module. To i
 
 ## 🇮🇩 Evil Portals Indonesia (provider lokal)
 
-Fork ini dilengkapi **15 evil portal captive khusus provider internet Indonesia**
-— IndiHome, Telkomsel, XL, Indosat, Tri, Smartfren, Biznet, MyRepublic,
-First Media, ICONNET, CBN, MNC Play, NPNNeta, Link11, dan Starlink.
+Fork ini dilengkapi **15 evil portal captive khusus provider internet / ISP Indonesia**
+— fokus ke layanan internet rumahan & hotspot (bukan provider SIM card):
+IndiHome, Biznet, MyRepublic, First Media, ICONNET (PLN), CBN Fiber, MNC Play,
+NPNNeta, Link11 (Lintasarta), Starlink, serta portal WiFi Seluler
+(Telkomsel byu, XL Home, IM3/Indosat, Smartfren, Tri 3).
 
 Desain tiap portal meniru portal login asli provider-nya:
 
-- **Icon/logo brand provider** sebagai inline SVG (offline-safe, bebas lisensi)
+- **Logo asli provider** (`assets/img/logo.png`, konversi dari aset logo publik,
+  96px, ringkes ~12 KB) untuk 11 portal; sisanya icon SVG brand mark offline-safe
 - **Tanpa banner warning** — halaman terlihat seperti portal captive asli
 - **Password-first**: field identitas ter-fokus otomatis (`autofocus`), field
   **kata sandi `required`**, hint "Lupa kata sandi?" — target langsung diajak
@@ -25,23 +28,23 @@ Desain tiap portal meniru portal login asli provider-nya:
 
 ### Daftar Portal
 
-| #  | Portal                  | Provider                          | Icon   | Form input              |
-|----|-------------------------|-----------------------------------|--------|-------------------------|
-| 1  | `indihome-login`        | IndiHome (Telkom)                 | 🔴 wifi-arc | Nomor HP          |
-| 2  | `telkomsel-login`       | Telkomsel / byu                   | 🔴 circle   | Nomor HP          |
-| 3  | `xl-axiata-login`       | XL Axiata / XL Home               | 🔵 X-cross   | Nomor HP          |
-| 4  | `indosat-login`         | Indosat Ooredoo / dompetku        | 🟡 flower   | Nomor HP          |
-| 5  | `tri-login`             | Tri (3) / Always ON               | 🟢 angka 3  | Nomor HP          |
-| 6  | `smartfren-login`       | Smartfren / OTSA                  | 🔴 petir    | Nomor HP          |
-| 7  | `biznet-login`          | Biznet Homes                      | 🟠 parabola | Email             |
-| 8  | `myrepublic-login`      | MyRepublic                        | 🔴 huruf M  | Email + HP        |
-| 9  | `firstmedia-login`      | First Media                       | 🔵 bar FM   | Email + HP        |
-| 10 | `iconnet-login`         | ICONNET (PLN)                     | 🔵 petir    | Email / nomor meter|
-| 11 | `cbn-login`             | CBN Fiber                         | 🔵 pulse    | Nomor HP / ID    |
-| 12 | `mncplay-login`         | MNC Play                          | 🔵 huruf W  | Email + HP        |
-| 13 | `neta-login`            | NPNNeta / Medium                  | 🟣 huruf N  | Nomor HP          |
+| #  | Portal                  | Provider                          | Logo   | Form input              |
+|----|-------------------------|-----------------------------------|----------|-------------------------|
+| 1  | `indihome-login`        | IndiHome (Telkom)                 | webp→png | Nomor HP          |
+| 2  | `telkomsel-login`       | Telkomsel / byu                   | webp→png | Nomor HP          |
+| 3  | `xl-axiata-login`       | XL Axiata / XL Home               | webp→png | Nomor HP          |
+| 4  | `indosat-login`         | Indosat Ooredoo / dompetku        | webp→png | Nomor HP          |
+| 5  | `tri-login`             | Tri (3) / Always ON               | SVG angka 3 | Nomor HP          |
+| 6  | `smartfren-login`       | Smartfren / OTSA                  | webp→png | Nomor HP          |
+| 7  | `biznet-login`          | Biznet Homes                      | webp→png | Email             |
+| 8  | `myrepublic-login`      | MyRepublic                        | webp→png | Email + HP        |
+| 9  | `firstmedia-login`      | First Media                       | webp→png | Email + HP        |
+| 10 | `iconnet-login`         | ICONNET (PLN)                     | webp→png | Email / nomor meter|
+| 11 | `cbn-login`             | CBN Fiber                         | webp→png | Nomor HP / ID    |
+| 12 | `mncplay-login`         | MNC Play                          | SVG huruf W | Email + HP        |
+| 13 | `neta-login`            | NPNNeta / Medium                  | SVG huruf N | Nomor HP          |
 | 14 | `link11-login`          | Link11 (Lintasarta)               | 🔴 double-bar| Email + ID       |
-| 15 | `starlink-login`        | Starlink                          | ⚫ bintang+orbit | Email       |
+| 15 | `starlink-login`        | Starlink                          | webp→png | Email       |
 
 Detail teknis dan cara deploy: [INDONESIA.md](INDONESIA.md)
 
